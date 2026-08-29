@@ -1,8 +1,10 @@
 # Personal scan data - never commit
 *.zip
 *-results/
+*-results-*/
 iphone-backup/
 iphone-results/
+iphone-results-*/
 # Large / built binaries - distribute via Releases, or fetch at build time
 *.exe
 *.dll
@@ -11,3 +13,14 @@ assets/adb*
 assets/AdbWin*
 raqeeb-ios-tools/
 demo.keystore
+# Build output
+build/
+dist/
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+# Local logs / scratch
+*.log
+log/
